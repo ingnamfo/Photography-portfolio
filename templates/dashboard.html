@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="text-center mb-4">Dashboard</h2>
+<div class="row">
+{% for photo in photos %}
+<div class="col-md-3 mb-4">
+<div class="card shadow-sm">
+<img src="{{ url_for('static', filename='images/' ~ photo.filename) }}" alt="{{ photo.title }}" class="card-img-top" style="width:250px;height:150px;object-fit:cover;">
+<div class="card-body"><h6 class="card-title">{{ photo.title }}</h6></div>
+</div>
+</div>
+{% endfor %}
+</div>
+{% endblock %}

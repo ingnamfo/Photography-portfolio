@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="text-center mb-4"><strong>About Me</strong></h2>
+
+<div class="row justify-content-center align-items-center about-card p-4 shadow-sm bg-white rounded">
+    <div class="col-md-4 text-center mb-3 mb-md-0">
+        <img src="{{ url_for('static', filename='images/me.jpg') }}" 
+             alt="Profile" class="about-img">
+    </div>
+    <div class="col-md-8">
+         <p>Hello! I’m <strong>Malbika Ingnam</strong>, a second-year <strong>BIT student</strong> at Texas College of Management & IT.  
+                I have a passion for <strong>web development</strong> and <strong>photography</strong>.  
+                I love building websites, exploring new technologies, and capturing special moments through my lens.  
+                This portfolio showcases my <strong>photography projects</strong> 
+                and <strong>web development work</strong>, demonstrating my creativity and technical skills.</p>
+        <p>
+            My goal is to create visually stunning images while sharing the beauty of the world with everyone.
+        </p>
+    </div>
+</div>
+
+{% endblock %}
