@@ -3,7 +3,7 @@ body {
     background-color: #f8f9fa;
 }
 
-/* Hero Section */
+
 .hero-section {
     position: relative;
     height: 80vh;
@@ -18,12 +18,12 @@ body {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: brightness(0.6); /* dark overlay effect */
+    filter: brightness(0.6); 
     transition: transform 0.5s ease;
 }
 
 .hero-section:hover .hero-img {
-    transform: scale(1.05); /* subtle zoom on hover */
+    transform: scale(1.05); 
 }
 
 .hero-overlay {
@@ -54,7 +54,7 @@ body {
     padding: 10px 25px;
 }
 
-/* Fade-in animations */
+
 @keyframes fadeInDown {
     0% { opacity: 0; transform: translate(-50%, -60%); }
     100% { opacity: 1; transform: translate(-50%, -50%); }
@@ -64,7 +64,7 @@ body {
     100% { opacity: 1; transform: translate(-50%, -50%); }
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
     .hero-overlay h1 {
         font-size: 2rem;
@@ -74,7 +74,7 @@ body {
     }
 }
 
-/* Cards */
+
 .card-title {
     font-weight: bold;
     text-align: center;
@@ -86,7 +86,7 @@ body {
     transform: scale(1.05);
 }
 
-/* Photo page */
+
 img {
     border-radius: 5px;
 }
@@ -94,7 +94,7 @@ img {
     min-width: 120px;
 }
 
-/* About Me section styling */
+
 .about-card {
     background-color: #ffffff;
     border-radius: 10px;
@@ -105,8 +105,8 @@ img {
 .about-img {
     width: 250px;
     height: 250px;
-    object-fit: cover;   /* ensures square crop */
-    border-radius: 10px; /* optional: slightly rounded corners */
+    object-fit: cover;   
+    border-radius: 10px; 
     box-shadow: 0 4px 12px rgba(0,0,0,0.2);
     transition: transform 0.3s ease;
 }
@@ -116,7 +116,7 @@ img {
     cursor: pointer;
 }
 
-/* About Me text */
+
 .about-card h3 {
     font-weight: bold;
     margin-bottom: 15px;
@@ -128,7 +128,7 @@ img {
     color: #333;
 }
 
-/* Footer */
+
 footer {
     background-color: #343a40;
     color: white;
@@ -139,44 +139,41 @@ footer {
 
 
 
-
-/* Center images in cards and add hover effect */
 .card {
     display: flex;
     flex-direction: column;
-    align-items: center;       /* center horizontally */
-    justify-content: flex-start; /* top align content, not touching above */
-    padding: 15px;             /* space inside card */
-    margin: 10px auto;         /* space between cards */
+    align-items: center;      
+    justify-content: flex-start; 
+    padding: 15px;           
+    margin: 10px auto;         
     background-color: white;
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 
-/* Card image */
 .card-img-top {
     width: 100%;
-    max-width: 350px;      /* fixed width */
-    height: 250px;         /* fixed height */
-    object-fit: cover;     /* image fills card nicely */
+    max-width: 350px;     
+    height: 250px;       
+    object-fit: cover;     
     transition: transform 0.3s ease, box-shadow 0.3s ease;
     border-radius: 8px;
-    margin-bottom: 15px;   /* space below image */
+    margin-bottom: 15px;   
 }
 
-/* Hover effect */
+
 .card-img-top:hover {
     transform: scale(1.05);   
     box-shadow: 0 8px 16px rgba(0,0,0,0.3);
     cursor: zoom-in;
 }
 
-/* Center card text below image */
+
 .card-body {
     text-align: center;
-    margin-top: 10px;  /* adds spacing above text */
+    margin-top: 10px;  
 }
-/* Responsive adjustments */
+
 @media (max-width: 768px) {
     .hero-section h1 {
         font-size: 2rem;

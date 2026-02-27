@@ -2,7 +2,7 @@ from flask import Flask, render_template
 
 app = Flask(__name__)
 
-# Static list of photos
+
 photos = [
     {'id':1,'title':'Silent Glow','description':'A single soft light glowing in the dark.','filename':'ph1.jpg'},
     {'id':2,'title':'Burning Passion','description':'Bright flames rising with warmth and energy.','filename':'fire.jpg'},
@@ -33,10 +33,9 @@ def photo(photo_id):
     if not photo_item:
         return "Photo not found", 404
 
-    # Find index of current photo
+   
     index = next(i for i, p in enumerate(photos) if p['id']==photo_id)
 
-    # Previous and Next photo IDs (loop around)
     prev_photo = photos[index - 1] if index > 0 else photos[-1]
     next_photo = photos[index + 1] if index < len(photos) - 1 else photos[0]
 
